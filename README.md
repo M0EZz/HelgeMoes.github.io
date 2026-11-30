@@ -1,8 +1,3 @@
----
-title: Welcome
-layout: default
----
-
 # 👋 Welcome to My GitHub Pages Site
 
 This is a personal or project-based website hosted with [GitHub Pages](https://pages.github.com).
@@ -25,4 +20,4 @@ Feel free to explore my repositories or get in touch!
 
 ## 📬 Contact
 
-You can reach me via [GitHub](https://github.com/yourusername) or [email](mailto:helgemoes@gmail.com).
+You can reach me via [GitHub](https://github.com/M0EZz) or [email](mailto:helgemoes@gmail.com).
