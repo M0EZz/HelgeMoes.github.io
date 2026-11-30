@@ -9,10 +9,11 @@ This is a personal or project-based website hosted with [GitHub Pages](https://p
 
 ## 🌟 About Me
 
-Hi! I'm **[Your Name]**, and I’m interested in:
+Hi! I'm **Helge Moes**, and I’m interested in:
 
-- 🚀 Data Science
+- 🚀 Data Science / Analysis
 - 📊 Social Research
+- 💻 Media
 - 💡 AI & Ethics
 
 Feel free to explore my repositories or get in touch!
@@ -24,4 +25,4 @@ Feel free to explore my repositories or get in touch!
 
 ## 📬 Contact
 
-You can reach me via [GitHub](https://github.com/yourusername) or [email](mailto:you@example.com).
+You can reach me via [GitHub](https://github.com/yourusername) or [email](mailto:helgemoes@gmail.com).
