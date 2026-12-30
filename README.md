@@ -7,7 +7,9 @@ This is a personal or project-based website hosted with [GitHub Pages](https://p
 Hi! I'm **Helge Moes**, and I’m interested in:
 
 - 🚀 Data Science & Analysis
-- 📊 Social Research
+- 📊 Mixed Methods
+- 📈 Statistics
+- 🧑‍💻 User & Social Research
 - 💻 Media & Information
 - 💡 AI & Ethics
 
