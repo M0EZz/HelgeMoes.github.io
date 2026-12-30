@@ -6,9 +6,9 @@ This is a personal or project-based website hosted with [GitHub Pages](https://p
 
 Hi! I'm **Helge Moes**, and I’m interested in:
 
-- 🚀 Data Science / Analysis
+- 🚀 Data Science & Analysis
 - 📊 Social Research
-- 💻 Media
+- 💻 Media & Information
 - 💡 AI & Ethics
 
 Feel free to explore my repositories or get in touch!
