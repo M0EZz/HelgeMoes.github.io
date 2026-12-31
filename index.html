@@ -51,14 +51,6 @@
         padding: 14px 24px;
         box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
       }
-      nav::before {
-        content: "Helge Moes";
-        margin-right: auto;
-        font:
-          600 20px Georgia,
-          serif;
-        color: #0f172a;
-      }
       nav a {
         padding: 4px 10px;
         border-radius: 8px;
@@ -276,20 +268,39 @@
       .dark details:hover {
         background: #20242c;
       }
+
+      /* ---------- Name in the menu (back to the home tab) ---------- */
+      nav #home,
+      nav #home:hover {
+        margin-right: auto;
+        padding: 0;
+        background: none;
+        box-shadow: none;
+        transform: none;
+        font:
+          600 20px Georgia,
+          serif;
+        color: #0f172a;
+      }
+      .dark nav #home {
+        color: #f1f5f9;
+      }
     </style>
   </head>
   <body>
     <!-- Top menu -->
     <nav>
+      <a id="home" href="#about">Helge Moes</a>
       <a href="#about">About</a><a href="#experience">Experience</a
       ><a href="#education">Education</a><a href="#projects">Projects</a
-      ><a href="#skills">Skills</a>
+      ><a href="#awards">Awards</a>
+      <a href="#skills">Skills</a>
       <button id="theme" type="button"></button>
     </nav>
     <div class="wrap">
       <!-- Profile column -->
       <aside>
-        <img src="Helge.jpg" alt="Portrait of Helge Moes" />
+        <img src="Helge%20Moes.jpg" alt="Portrait of Helge Moes" />
         <h1>Helge Moes</h1>
         <p>
           Research MSc Communication Science<br />Honours BA Media &amp; Information<br />Amsterdam
@@ -734,6 +745,14 @@
           <p><b>Design:</b> Graphic, visual and UX/UI design.</p>
           <h2>Languages</h2>
           <p>Dutch (native), English (native), French (B2), German (B2), Korean (A1).</p>
+        </section>
+        <!-- ========== AWARDS ========== -->
+        <section id="awards">
+          <h2>Grants and Awards</h2>
+          <!-- Copy this block for each grant or award:
+<div class="row"><span class="d">Month Year</span><div><b>Name</b><br />Organisation</div></div>
+-->
+          <p>Details to follow.</p>
         </section>
       </main>
     </div>
