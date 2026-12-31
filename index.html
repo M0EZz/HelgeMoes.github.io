@@ -200,6 +200,82 @@
           transition: none !important;
         }
       }
+
+      /* ---------- Theme button and footer ---------- */
+      #theme {
+        border: 0;
+        border-radius: 8px;
+        padding: 4px 10px;
+        background: #ececee;
+        color: #475569;
+        font: inherit;
+        cursor: pointer;
+      }
+      footer {
+        text-align: center;
+        padding: 24px;
+        font-size: 0.85em;
+        color: #6b7280;
+      }
+      .row a {
+        font-size: 0.95em;
+      }
+      .row {
+        grid-template-columns: 160px 1fr;
+      }
+      @media (max-width: 700px) {
+        .row {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ---------- Dark mode ---------- */
+      :root.dark {
+        color-scheme: dark;
+      }
+      .dark body,
+      .dark nav {
+        background: #111318;
+        color: #cbd5e1;
+      }
+      .dark h1,
+      .dark h2,
+      .dark b,
+      .dark summary,
+      .dark nav::before {
+        color: #f1f5f9;
+      }
+      .dark a,
+      .dark footer,
+      .dark .d {
+        color: #a5adba;
+      }
+      .dark a:hover {
+        color: #e2e8f0;
+      }
+      .dark nav a,
+      .dark .ic a,
+      .dark #theme {
+        background: #262a33;
+        color: #cbd5e1;
+      }
+      .dark nav a:hover,
+      .dark .ic a:hover,
+      .dark #theme:hover {
+        background: #343945;
+      }
+      .dark nav a.on {
+        background: #454b59;
+        color: #fff;
+      }
+      .dark details {
+        background: #191c23;
+        border-color: #2c313c;
+      }
+      .dark .row:hover,
+      .dark details:hover {
+        background: #20242c;
+      }
     </style>
   </head>
   <body>
@@ -208,11 +284,12 @@
       <a href="#about">About</a><a href="#experience">Experience</a
       ><a href="#education">Education</a><a href="#projects">Projects</a
       ><a href="#skills">Skills</a>
+      <button id="theme" type="button"></button>
     </nav>
     <div class="wrap">
       <!-- Profile column -->
       <aside>
-        <img src="Helge Moes.jpg" alt="Portrait of Helge Moes" />
+        <img src="Helge.jpg" alt="Portrait of Helge Moes" />
         <h1>Helge Moes</h1>
         <p>
           Research MSc Communication Science<br />Honours BA Media &amp; Information<br />Amsterdam
@@ -266,119 +343,270 @@
         <section id="experience">
           <h2>Experience</h2>
           <div class="row">
-            <span class="d">2024 – 2026</span>
-            <div><b>Strategy Executive</b><br />MeMo² (Kantar)</div>
-          </div>
-          <div class="row">
-            <span class="d">2024 – 2025</span>
-            <div><b>Audio/Visual Technician</b><br />University of Amsterdam</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2024</span>
-            <div><b>Data Researcher</b><br />Smart.pr</div>
-          </div>
-          <div class="row">
-            <span class="d">2023 – 2024</span>
-            <div><b>Research master’s internship</b><br />Dutch Public Broadcaster (NPO)</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2024</span>
-            <div><b>Research Assistant (ASCoR)</b><br />University of Amsterdam</div>
-          </div>
-          <div class="row">
-            <span class="d">2021 – 2023</span>
-            <div><b>Teaching Assistant</b><br />Amsterdam Business School</div>
-          </div>
-          <div class="row">
-            <span class="d">2021</span>
+            <span class="d">Dec 2024 – Aug 2026</span>
             <div>
-              <b>MediaLAB traineeship: Digital Transformation Design</b><br />Digital Society School
-              (HvA)
+              <b>Strategy Executive</b><br /><a
+                href="https://www.kantar.com/press-center/kantar-acquires-memo2-to-expand-cross-media-effectiveness-offering"
+                target="_blank"
+                rel="noopener"
+                >MeMo² (Kantar)</a
+              >
             </div>
           </div>
           <div class="row">
-            <span class="d">2020 – 2022</span>
-            <div><b>Technical Support</b><br />Kantar</div>
+            <span class="d">Feb 2024 – Feb 2025</span>
+            <div>
+              <b>Audio/Visual Technician</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
+            </div>
           </div>
           <div class="row">
-            <span class="d">2019 – 2022</span>
-            <div><b>Media Panel Administrator</b><br />Kantar</div>
+            <span class="d">Jun 2022 – Dec 2024</span>
+            <div>
+              <b>Data Researcher</b><br /><a href="https://smart.pr" target="_blank" rel="noopener"
+                >Smart.pr</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2023 – Feb 2024</span>
+            <div>
+              <b>Research master’s internship</b><br /><a
+                href="https://www.mediastages.nl/blogs/2024/van-studie-naar-stagesucces-mijn-ervaring-bij-de-npo"
+                target="_blank"
+                rel="noopener"
+                >Dutch Public Broadcaster (NPO)</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2022 – Jul 2024</span>
+            <div>
+              <b>Research Assistant</b><br /><a
+                href="https://ascor.uva.nl"
+                target="_blank"
+                rel="noopener"
+                >ASCoR, University of Amsterdam</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2021 – Aug 2023</span>
+            <div>
+              <b>Teaching Assistant</b><br /><a
+                href="https://abs.uva.nl"
+                target="_blank"
+                rel="noopener"
+                >Amsterdam Business School</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Feb 2021 – Jul 2021</span>
+            <div>
+              <b>MediaLAB traineeship: Digital Transformation Design</b><br /><a
+                href="https://digitalsocietyschool.org/project/from-mbo-to-hbo-and-beyond-designing-for-better-transitions-in-dutch-education/"
+                target="_blank"
+                rel="noopener"
+                >Digital Society School (HvA)</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2020 – Aug 2022</span>
+            <div>
+              <b>Technical Support</b><br /><a
+                href="https://www.kantar.com"
+                target="_blank"
+                rel="noopener"
+                >Kantar</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Feb 2019 – Aug 2022</span>
+            <div>
+              <b>Media Panel Administrator</b><br /><a
+                href="https://www.kantar.com"
+                target="_blank"
+                rel="noopener"
+                >Kantar</a
+              >
+            </div>
           </div>
           <h2>Activities</h2>
           <div class="row">
-            <span class="d">2021 – now</span>
-            <div><b>Taekwondo Instructor</b><br />University Sports Centre</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2023</span>
-            <div><b>Editor</b><br />Inter Magazine</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2023</span>
-            <div><b>Editor, Media, Science and Technology</b><br />Red Pers</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2023</span>
-            <div><b>Exchange Ambassador</b><br />University of Amsterdam</div>
-          </div>
-          <div class="row">
-            <span class="d">2021 – 2022</span>
-            <div><b>Programme Committee member</b><br />Media &amp; Information</div>
-          </div>
-          <div class="row">
-            <span class="d">2019 – 2021</span>
+            <span class="d">Sep 2021 – now</span>
             <div>
-              <b>Committee member, later Promotion Committee chair</b><br />D.E.R.M. student sports
-              association
+              <b>Taekwondo Instructor</b><br /><a
+                href="https://www.usc.uva.nl"
+                target="_blank"
+                rel="noopener"
+                >University Sports Centre</a
+              >
             </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2022 – Sep 2023</span>
+            <div>
+              <b>Editor</b><br /><a
+                href="https://ziedaar.nl/?author_name=helge-moes"
+                target="_blank"
+                rel="noopener"
+                >Inter Magazine</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2022 – Aug 2023</span>
+            <div>
+              <b>Editor, Media, Science and Technology</b><br /><a
+                href="https://redpers.nl/author/helgemoes/"
+                target="_blank"
+                rel="noopener"
+                >Red Pers</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2022 – Feb 2023</span>
+            <div>
+              <b>Exchange Ambassador</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2021 – Jul 2022</span>
+            <div>
+              <b>Programme Committee member</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >Media &amp; Information, UvA</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2020 – Aug 2021</span>
+            <div><b>Chair, Promotion Committee</b><br />D.E.R.M. student sports association</div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2019 – Aug 2020</span>
+            <div><b>Committee member (Inteam)</b><br />D.E.R.M. student sports association</div>
           </div>
         </section>
         <!-- ========== EDUCATION ========== -->
         <section id="education">
           <h2>Education</h2>
           <div class="row">
-            <span class="d">2025</span>
-            <div><b>Post-bachelor Investigative Journalism</b><br />Hogeschool Utrecht</div>
-          </div>
-          <div class="row">
-            <span class="d">2022 – 2024</span>
+            <span class="d">Sep 2025 – Dec 2025</span>
             <div>
-              <b>Research Master’s Communication Science (144 ECTS)</b><br />University of Amsterdam
+              <b>Post-bachelor Investigative Journalism</b><br /><a
+                href="https://www.hu.nl"
+                target="_blank"
+                rel="noopener"
+                >Hogeschool Utrecht</a
+              >
             </div>
           </div>
           <div class="row">
-            <span class="d">2024</span>
-            <div><b>Winter School</b><br />Digital Methods Initiative</div>
-          </div>
-          <div class="row">
-            <span class="d">2023</span>
+            <span class="d">Sep 2022 – Jul 2024</span>
             <div>
-              <b>Summer School INCiTE</b><br />National University of Management, Phnom Penh
+              <b>Research Master’s Communication Science (144 ECTS)</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
             </div>
           </div>
           <div class="row">
-            <span class="d">2018 – 2022</span>
+            <span class="d">Jan 2024</span>
             <div>
-              <b>BA Media &amp; Information, Honours (306 ECTS)</b><br />University of Amsterdam
+              <b>Winter School</b><br /><a
+                href="https://www.digitalmethods.net/Dmi/WinterSchool2024OSINTerCensus"
+                target="_blank"
+                rel="noopener"
+                >Digital Methods Initiative</a
+              >
             </div>
           </div>
           <div class="row">
-            <span class="d">2022</span>
+            <span class="d">Jul 2023</span>
             <div>
-              <b>Erasmus exchange, European Languages, Culture and Society</b><br />University
-              College London
+              <b>Summer School INCiTE</b><br /><a
+                href="https://www.num.edu.kh"
+                target="_blank"
+                rel="noopener"
+                >National University of Management, Phnom Penh</a
+              >
             </div>
           </div>
           <div class="row">
-            <span class="d">2021 – 2022</span>
-            <div><b>Minor Psychology and the Brain</b><br />Vrije Universiteit Amsterdam</div>
+            <span class="d">Sep 2018 – Jul 2022</span>
+            <div>
+              <b>BA Media &amp; Information, Honours (306 ECTS)</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
+            </div>
           </div>
           <div class="row">
-            <span class="d">2020 – 2021</span>
-            <div><b>Pre-master’s Business Administration</b><br />University of Amsterdam</div>
+            <span class="d">Feb 2022 – Jul 2022</span>
+            <div>
+              <b>Erasmus exchange, European Languages, Culture and Society</b><br /><a
+                href="https://www.ucl.ac.uk"
+                target="_blank"
+                rel="noopener"
+                >University College London</a
+              >
+            </div>
           </div>
           <div class="row">
-            <span class="d">2016</span>
+            <span class="d">Sep 2021 – Feb 2022</span>
+            <div>
+              <b>Minor Psychology and the Brain</b><br /><a
+                href="https://vu.nl/en"
+                target="_blank"
+                rel="noopener"
+                >Vrije Universiteit Amsterdam</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2020 – Jul 2022</span>
+            <div>
+              <b>Honours Programme</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2020 – Feb 2021</span>
+            <div>
+              <b>Pre-master’s Business Administration</b><br /><a
+                href="https://www.uva.nl/en"
+                target="_blank"
+                rel="noopener"
+                >University of Amsterdam</a
+              >
+            </div>
+          </div>
+          <div class="row">
+            <span class="d">Sep 2016 – Nov 2016</span>
             <div><b>Cambridge English Proficiency (CPE)</b><br />Good Hope Studies, Cape Town</div>
           </div>
           <div class="row">
@@ -524,6 +752,36 @@
       }
       onhashchange = show;
       show();
+    </script>
+    <footer>
+      Design inspired by
+      <a href="https://github.com/xyjoey/PRISM" target="_blank" rel="noopener">PRISM</a> · Last
+      updated: <span id="updated"></span>
+    </footer>
+    <script>
+      // Date the published file was last changed
+      document.getElementById("updated").textContent = new Date(
+        document.lastModified,
+      ).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+      // Dark and light mode
+      const button = document.getElementById("theme");
+      function setTheme(dark) {
+        document.documentElement.classList.toggle("dark", dark);
+        button.textContent = dark ? "☀ Light" : "☾ Dark";
+      }
+      let saved;
+      try {
+        saved = localStorage.getItem("theme");
+      } catch (e) {}
+      setTheme(saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+      button.onclick = () => {
+        const dark = !document.documentElement.classList.contains("dark");
+        setTheme(dark);
+        try {
+          localStorage.setItem("theme", dark ? "dark" : "light");
+        } catch (e) {}
+      };
     </script>
   </body>
 </html>
