@@ -434,6 +434,11 @@
         background: #191c23;
         border-color: #2c313c;
       }
+      #certs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
     </style>
   </head>
   <body>
@@ -590,6 +595,16 @@
                 target="_blank"
                 rel="noopener"
                 >University Sports Centre</a
+              ><br /><a
+                href="https://taekwonmudo-hta.nl/taekwondo-examen-amsterdam-usc/"
+                target="_blank"
+                rel="noopener"
+                >Taekwondo exam Amsterdam USC in Almere</a
+              ><br /><a
+                href="https://www.uscsport.nl/sport/vechtsport/"
+                target="_blank"
+                rel="noopener"
+                >Martial arts at USC Sport</a
               >
             </div>
           </div>
@@ -597,7 +612,7 @@
             <span class="d">Sep 2022 – Sep 2023</span>
             <div>
               <b>Editor</b><br /><a
-                href="https://ziedaar.nl/?author_name=helge-moes"
+                href="https://intermagazine.nl/?author_name=helge-moes"
                 target="_blank"
                 rel="noopener"
                 >Inter Magazine</a
@@ -619,7 +634,7 @@
             <span class="d">Sep 2022 – Feb 2023</span>
             <div>
               <b>Exchange Ambassador</b><br /><a
-                href="https://www.uva.nl/en"
+                href="https://assets-eu-01.kc-usercontent.com/2a7f7854-b38e-015d-c63a-62b2c8fa2017/fc3a4074-d00c-4ada-a464-9838943dcede/Exchange%20Express%20-%20January%202023%20%282022-2023%29.pdf"
                 target="_blank"
                 rel="noopener"
                 >University of Amsterdam</a
@@ -818,6 +833,49 @@
               >View on GitHub</a
             >
           </details>
+          <details>
+            <summary>Developing-Media-Entertainment</summary>
+            <p>
+              Research, interviews, prototype testing and final report for the course Developing
+              Media Entertainment.
+            </p>
+            <a
+              href="https://github.com/m0ezz/Developing-Media-Entertainment"
+              target="_blank"
+              rel="noopener"
+              >View on GitHub</a
+            >
+          </details>
+          <details>
+            <summary>Content-Analysis</summary>
+            <p>
+              Content analysis project with SPSS syntax, reliability datasets and a Python script
+              for Reddit data.
+            </p>
+            <a href="https://github.com/m0ezz/Content-Analysis" target="_blank" rel="noopener"
+              >View on GitHub</a
+            >
+          </details>
+          <details>
+            <summary>NPO-Research-Internship</summary>
+            <p>Internship report and blog from my research internship at the NPO.</p>
+            <a
+              href="https://github.com/m0ezz/NPO-Research-Internship"
+              target="_blank"
+              rel="noopener"
+              >View on GitHub</a
+            >
+          </details>
+          <details>
+            <summary>Persuasive-Design-in-the-Digital-Era</summary>
+            <p>Blog post, advisory report and theoretical justification on persuasive design.</p>
+            <a
+              href="https://github.com/m0ezz/Persuasive-Design-in-the-Digital-Era"
+              target="_blank"
+              rel="noopener"
+              >View on GitHub</a
+            >
+          </details>
           <h2>Publications and features</h2>
           <div class="pubs">
             <a
@@ -840,11 +898,11 @@
             >
             <a
               class="pub"
-              href="https://ziedaar.nl/?author_name=helge-moes"
+              href="https://intermagazine.nl/?author_name=helge-moes"
               target="_blank"
               rel="noopener"
               ><b>Inter Magazine</b><span>My author page, from my time as editor.</span
-              ><small>ziedaar.nl ↗</small></a
+              ><small>intermagazine.nl ↗</small></a
             >
             <a
               class="pub"
@@ -899,10 +957,17 @@
         <!-- ========== AWARDS ========== -->
         <section id="awards">
           <h2>Grants and Awards</h2>
-          <!-- Copy this block for each grant or award:
-<div class="row"><span class="d">Month Year</span><div><b>Name</b><br />Organisation</div></div>
--->
-          <p>Details to follow.</p>
+          <!-- Add a date by putting <span class="d">Month Year</span> before the <div> -->
+          <div class="row">
+            <span class="d">Grant</span>
+            <div><b>Amsterdam University Fund</b></div>
+          </div>
+          <div class="row">
+            <span class="d">Grant</span>
+            <div><b>INCiTE fund</b></div>
+          </div>
+          <h2>Diplomas and Certificates</h2>
+          <div id="certs" class="tiles"></div>
         </section>
       </main>
     </div>
@@ -952,9 +1017,116 @@
         } catch (e) {}
       };
     </script>
-    <script src="news.js"></script>
+    <!-- ========== EDIT YOUR NEWS AND PDF TILES HERE ========== -->
     <script>
-      // Build the bulletin and the PDF tiles from news.js
+      // YOUR BULLETIN. Only people with write access to your repo can change this file.
+      // To add news: copy one line, paste it at the TOP of the list, edit it and commit.
+      // type must be "Education", "Job", "Activity" or "Project".
+      window.NEWS = [
+        { date: "Oct 2026", type: "Education", text: "Cyber Security Insight Course" },
+        {
+          date: "Dec 2025",
+          type: "Education",
+          text: "Completed the post-bachelor in Investigative Journalism, Hogeschool Utrecht",
+        },
+        { date: "Dec 2024", type: "Job", text: "Started as Strategy Executive at MeMo² (Kantar)" },
+        {
+          date: "Jul 2024",
+          type: "Education",
+          text: "Completed the Research Master’s in Communication Science",
+        },
+        { date: "Mar 2024", type: "Project", text: "Published OSINTer-Census" },
+        { date: "Mar 2024", type: "Project", text: "Published my research master’s thesis" },
+        { date: "Feb 2024", type: "Project", text: "Published Digital-Analytics" },
+        {
+          date: "Feb 2024",
+          type: "Project",
+          text: "Published Big Data and Automated Content Analysis",
+        },
+        {
+          date: "Feb 2024",
+          type: "Job",
+          text: "Started as Audio/Visual Technician, University of Amsterdam",
+        },
+        { date: "Jan 2024", type: "Education", text: "Digital Methods Initiative Winter School" },
+        { date: "Sep 2023", type: "Job", text: "Started research master’s internship at the NPO" },
+        { date: "Jul 2023", type: "Education", text: "Summer School INCiTE, Phnom Penh" },
+        { date: "Sep 2022", type: "Job", text: "Started as Research Assistant at ASCoR" },
+        { date: "Sep 2022", type: "Activity", text: "Became editor at Red Pers" },
+        { date: "Sep 2022", type: "Activity", text: "Became editor at Inter Magazine" },
+        {
+          date: "Sep 2022",
+          type: "Activity",
+          text: "Became Exchange Ambassador, University of Amsterdam",
+        },
+        {
+          date: "Jul 2022",
+          type: "Education",
+          text: "Completed the BA Media & Information and Honours Programme",
+        },
+        { date: "Jun 2022", type: "Job", text: "Started as Data Researcher at Smart.pr" },
+        {
+          date: "Feb 2022",
+          type: "Education",
+          text: "Erasmus exchange at University College London",
+        },
+        {
+          date: "Sep 2021",
+          type: "Education",
+          text: "Started the minor Psychology and the Brain, VU Amsterdam",
+        },
+        {
+          date: "Sep 2021",
+          type: "Job",
+          text: "Started as Teaching Assistant, Amsterdam Business School",
+        },
+        { date: "Sep 2021", type: "Activity", text: "Started as Taekwondo Instructor" },
+        {
+          date: "Sep 2021",
+          type: "Activity",
+          text: "Joined the Programme Committee Media & Information",
+        },
+        { date: "Feb 2021", type: "Job", text: "MediaLAB traineeship, Digital Society School" },
+        {
+          date: "Sep 2020",
+          type: "Education",
+          text: "Started the pre-master’s in Business Administration",
+        },
+        { date: "Sep 2020", type: "Job", text: "Started in Technical Support at Kantar" },
+        {
+          date: "Sep 2020",
+          type: "Activity",
+          text: "Became chair of the D.E.R.M. Promotion Committee",
+        },
+        { date: "Sep 2019", type: "Activity", text: "Joined the D.E.R.M. committee (Inteam)" },
+        { date: "Feb 2019", type: "Job", text: "Started as Media Panel Administrator at Kantar" },
+        {
+          date: "Sep 2018",
+          type: "Education",
+          text: "Started the BA Media & Information, University of Amsterdam",
+        },
+        {
+          date: "Nov 2016",
+          type: "Education",
+          text: "Cambridge English Proficiency (CPE), Cape Town",
+        },
+        { date: "2016", type: "Education", text: "VWO diploma, Rudolf Steiner College, Haarlem" },
+      ];
+
+      // PDF tiles on the Projects tab. Upload the PDF next to index.html, then add a line here.
+      window.CERTIFICATES = [
+        { title: "MSc Communication Science (research), Aug 2024", file: "Diploma_MSc.pdf" },
+        { title: "BA Media and Information, Aug 2022", file: "Diploma_BA.pdf" },
+        { title: "Investigative Journalism, Dec 2025", file: "Certificate_Journalism.pdf" },
+        { title: "Cyber Security Insight Course, Oct 2026", file: "Certificate_Cyber.pdf" },
+      ];
+      window.DOCUMENTS = [
+        { title: "Research Master’s thesis", file: "Thesis.pdf" },
+        { title: "Thesis preregistration", file: "Preregistration.pdf" },
+      ];
+    </script>
+    <script>
+      // Build the bulletin and the PDF tiles from the lists above
       function make(tag, props, parent) {
         const el = Object.assign(document.createElement(tag), props);
         parent.appendChild(el);
@@ -978,20 +1150,22 @@
         );
       });
       const viewer = document.getElementById("viewer");
-      (window.DOCUMENTS || []).forEach((d) => {
-        const tile = make(
-          "button",
-          { type: "button", className: "tile" },
-          document.getElementById("docs"),
-        );
-        make("i", { className: "fa-solid fa-file-pdf" }, tile);
-        make("span", { textContent: d.title }, tile);
-        tile.onclick = () => {
-          viewer.querySelector("iframe").src = d.file;
-          document.getElementById("open").href = d.file;
-          viewer.showModal();
-        };
-      });
+      [...window.CERTIFICATES.map((c) => ({ ...c, box: "certs" })), ...window.DOCUMENTS].forEach(
+        (d) => {
+          const tile = make(
+            "button",
+            { type: "button", className: "tile" },
+            document.getElementById(d.box || "docs"),
+          );
+          make("i", { className: "fa-solid fa-file-pdf" }, tile);
+          make("span", { textContent: d.title }, tile);
+          tile.onclick = () => {
+            viewer.querySelector("iframe").src = d.file;
+            document.getElementById("open").href = d.file;
+            viewer.showModal();
+          };
+        },
+      );
     </script>
     <script>
       // News pages: eight items per page, newest first
