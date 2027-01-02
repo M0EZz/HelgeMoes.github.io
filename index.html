@@ -285,6 +285,155 @@
       .dark nav #home {
         color: #f1f5f9;
       }
+
+      /* ---------- News labels ---------- */
+      .row a.label {
+        display: inline-block;
+        margin-bottom: 2px;
+        padding: 0 10px;
+        border-radius: 999px;
+        background: #ececee;
+        color: #475569;
+        font-size: 0.8em;
+        text-decoration: none;
+      }
+      .row a.label:hover {
+        background: #dcdde0;
+      }
+      .dark .row a.label {
+        background: #262a33;
+        color: #cbd5e1;
+      }
+
+      /* ---------- News labels and page buttons ---------- */
+      .label {
+        display: inline-block;
+        margin-right: 6px;
+        padding: 0 10px;
+        border-radius: 999px;
+        background: #ececee;
+        color: #475569;
+        font-size: 0.8em;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      #pager {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      #pager button {
+        border: 0;
+        border-radius: 8px;
+        padding: 4px 12px;
+        background: #ececee;
+        color: #475569;
+        font: inherit;
+        cursor: pointer;
+      }
+      #pager button.on {
+        background: #cfd1d6;
+        color: #0f172a;
+      }
+      .dark .label,
+      .dark #pager button {
+        background: #262a33;
+        color: #cbd5e1;
+      }
+      .dark #pager button.on {
+        background: #454b59;
+        color: #fff;
+      }
+      .row[hidden] {
+        display: none;
+      }
+
+      /* ---------- PDF tiles and preview window ---------- */
+      #docs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+      .tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        width: 140px;
+        padding: 16px 10px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        background: #fff;
+        color: #475569;
+        font: inherit;
+        cursor: pointer;
+        transition: transform 0.2s;
+      }
+      .tile i,
+      .tile svg {
+        font-size: 32px;
+      }
+      .tile:hover {
+        transform: translateY(-3px);
+      }
+      #viewer {
+        width: min(900px, 94vw);
+        border: 0;
+        border-radius: 12px;
+        padding: 12px;
+      }
+      #viewer iframe {
+        width: 100%;
+        height: 75vh;
+        border: 0;
+      }
+      #viewer p {
+        display: flex;
+        justify-content: space-between;
+        margin: 0 0 8px;
+      }
+      .dark .tile,
+      .dark #viewer {
+        background: #191c23;
+        border-color: #2c313c;
+        color: #cbd5e1;
+      }
+
+      /* ---------- Occupation and publication tiles ---------- */
+      .job {
+        margin: 4px 0;
+        font-weight: 600;
+      }
+      .pubs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 12px;
+      }
+      .pub {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding: 14px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        color: #475569;
+        text-decoration: none;
+        transition: transform 0.2s;
+      }
+      .pub:hover {
+        transform: translateY(-3px);
+      }
+      .pub span {
+        font-size: 0.9em;
+      }
+      .pub small {
+        margin-top: auto;
+      }
+      .dark a.pub {
+        background: #191c23;
+        border-color: #2c313c;
+      }
     </style>
   </head>
   <body>
@@ -302,6 +451,7 @@
       <aside>
         <img src="Helge%20Moes.jpg" alt="Portrait of Helge Moes" />
         <h1>Helge Moes</h1>
+        <p class="job">Rijks I-Trainee</p>
         <p>
           Research MSc Communication Science<br />Honours BA Media &amp; Information<br />Amsterdam
         </p>
@@ -317,10 +467,6 @@
             ><i class="fa-brands fa-linkedin"></i
           ></a>
         </p>
-        <p>
-          <b>Interests</b><br />OSINT<br />Digital methods<br />Investigative journalism<br />Data
-          and storytelling
-        </p>
       </aside>
       <main>
         <!-- ========== ABOUT ========== -->
@@ -332,23 +478,9 @@
             turn complex information into clear, persuasive messages, and I enjoy working where
             innovation, creativity and strategy meet.
           </p>
-          <h2>Highlights</h2>
-          <div class="row">
-            <span class="d">Oct 2026</span>
-            <div>
-              <b>Cyber Security Insights course</b><br />Ministry of Defence, Rijks I-Traineeship
-            </div>
-          </div>
-          <div class="row">
-            <span class="d">Dec 2025</span>
-            <div><b>Post-bachelor Investigative Journalism</b><br />Hogeschool Utrecht</div>
-          </div>
-          <div class="row">
-            <span class="d">Jul 2024</span>
-            <div>
-              <b>Research Master’s in Communication Science</b><br />University of Amsterdam
-            </div>
-          </div>
+          <h2>News</h2>
+          <div id="news"></div>
+          <div id="pager" aria-label="News pages"></div>
         </section>
         <!-- ========== EXPERIENCE ========== -->
         <section id="experience">
@@ -635,6 +767,15 @@
         </section>
         <!-- ========== PROJECTS ========== -->
         <section id="projects">
+          <h2>Documents</h2>
+          <div id="docs"></div>
+          <dialog id="viewer">
+            <p>
+              <a id="open" target="_blank">Open PDF</a>
+              <button type="button" onclick="this.closest('dialog').close()">Close</button>
+            </p>
+            <iframe title="PDF preview"></iframe>
+          </dialog>
           <h2>Projects</h2>
           <details>
             <summary>OSINTer-Census</summary>
@@ -678,58 +819,67 @@
             >
           </details>
           <h2>Publications and features</h2>
-          <ul>
-            <li>
-              <a
-                href="https://osintforukraine.com/publications/amsterdam-matrix-handbook"
-                target="_blank"
-                rel="noopener"
-                >OSINT: Amsterdam Matrix Handbook</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://www.digitalmethods.net/Dmi/WinterSchool2024OSINTerCensus"
-                target="_blank"
-                rel="noopener"
-                >Digital Methods Initiative: OSINTer Census</a
-              >
-            </li>
-            <li>
-              <a href="https://ziedaar.nl/?author_name=helge-moes" target="_blank" rel="noopener"
-                >Inter Magazine</a
-              >
-            </li>
-            <li>
-              <a href="https://redpers.nl/author/helgemoes/" target="_blank" rel="noopener"
-                >Red Pers</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://digitalsocietyschool.org/project/from-mbo-to-hbo-and-beyond-designing-for-better-transitions-in-dutch-education/"
-                target="_blank"
-                rel="noopener"
-                >Digital Society School</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://www.mediastages.nl/blogs/2024/van-studie-naar-stagesucces-mijn-ervaring-bij-de-npo"
-                target="_blank"
-                rel="noopener"
-                >Mediastages</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://npo.nl/innovatie/nieuws/hoe-was-de-dutch-design-week-2023"
-                target="_blank"
-                rel="noopener"
-                >NPO Innovatie</a
-              >
-            </li>
-          </ul>
+          <div class="pubs">
+            <a
+              class="pub"
+              href="https://osintforukraine.com/publications/amsterdam-matrix-handbook"
+              target="_blank"
+              rel="noopener"
+              ><b>OSINT: Amsterdam Matrix Handbook</b
+              ><span>Handbook on open-source intelligence, on OSINT for Ukraine.</span
+              ><small>osintforukraine.com ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://www.digitalmethods.net/Dmi/WinterSchool2024OSINTerCensus"
+              target="_blank"
+              rel="noopener"
+              ><b>OSINTer Census</b
+              ><span>Project page from the Digital Methods Initiative Winter School 2024.</span
+              ><small>digitalmethods.net ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://ziedaar.nl/?author_name=helge-moes"
+              target="_blank"
+              rel="noopener"
+              ><b>Inter Magazine</b><span>My author page, from my time as editor.</span
+              ><small>ziedaar.nl ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://redpers.nl/author/helgemoes/"
+              target="_blank"
+              rel="noopener"
+              ><b>Red Pers</b><span>My author page: media, science and technology.</span
+              ><small>redpers.nl ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://digitalsocietyschool.org/project/from-mbo-to-hbo-and-beyond-designing-for-better-transitions-in-dutch-education/"
+              target="_blank"
+              rel="noopener"
+              ><b>Digital Society School</b
+              ><span>Designing better transitions in Dutch education, from MBO to HBO.</span
+              ><small>digitalsocietyschool.org ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://www.mediastages.nl/blogs/2024/van-studie-naar-stagesucces-mijn-ervaring-bij-de-npo"
+              target="_blank"
+              rel="noopener"
+              ><b>Mediastages</b><span>Blog about my internship experience at the NPO.</span
+              ><small>mediastages.nl ↗</small></a
+            >
+            <a
+              class="pub"
+              href="https://npo.nl/innovatie/nieuws/hoe-was-de-dutch-design-week-2023"
+              target="_blank"
+              rel="noopener"
+              ><b>NPO Innovatie</b><span>Article about Dutch Design Week 2023.</span
+              ><small>npo.nl ↗</small></a
+            >
+          </div>
         </section>
         <!-- ========== SKILLS ========== -->
         <section id="skills">
@@ -801,6 +951,67 @@
           localStorage.setItem("theme", dark ? "dark" : "light");
         } catch (e) {}
       };
+    </script>
+    <script src="news.js"></script>
+    <script>
+      // Build the bulletin and the PDF tiles from news.js
+      function make(tag, props, parent) {
+        const el = Object.assign(document.createElement(tag), props);
+        parent.appendChild(el);
+        return el;
+      }
+      const tabs = {
+        Education: "education",
+        Job: "experience",
+        Activity: "experience",
+        Project: "projects",
+      };
+      (window.NEWS || []).forEach((n) => {
+        const row = make("div", { className: "row news" }, document.getElementById("news"));
+        make("span", { className: "d", textContent: n.date }, row);
+        const body = make("div", {}, row);
+        make("div", { textContent: n.text }, body);
+        make(
+          "a",
+          { className: "label", href: "#" + (tabs[n.type] || "about"), textContent: n.type },
+          body,
+        );
+      });
+      const viewer = document.getElementById("viewer");
+      (window.DOCUMENTS || []).forEach((d) => {
+        const tile = make(
+          "button",
+          { type: "button", className: "tile" },
+          document.getElementById("docs"),
+        );
+        make("i", { className: "fa-solid fa-file-pdf" }, tile);
+        make("span", { textContent: d.title }, tile);
+        tile.onclick = () => {
+          viewer.querySelector("iframe").src = d.file;
+          document.getElementById("open").href = d.file;
+          viewer.showModal();
+        };
+      });
+    </script>
+    <script>
+      // News pages: eight items per page, newest first
+      const items = [...document.querySelectorAll(".news")];
+      const pager = document.getElementById("pager");
+      function showPage(page) {
+        items.forEach((item, i) => (item.hidden = Math.floor(i / 8) !== page));
+        [...pager.children].forEach((b, i) => {
+          b.className = i === page ? "on" : "";
+          b.setAttribute("aria-current", i === page);
+        });
+      }
+      for (let i = 0; i < Math.ceil(items.length / 8); i++) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = i + 1;
+        b.onclick = () => showPage(i);
+        pager.appendChild(b);
+      }
+      showPage(0);
     </script>
   </body>
 </html>
